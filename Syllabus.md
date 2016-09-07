@@ -12,7 +12,7 @@ Monday – 9.5 - NO CLASS (HOLIDAY)
 
 Wednesday – 9.7 – Documenting Work
 - Setting Up GitHub Repo: [How To] (https://guides.github.com/activities/hello-world/#intro)
-- Creating Wiki using Markdown Formatting: [Cheat Sheet] (https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [Creating Wiki] (https://github.com/zevenrodriguez/mtec/wiki/Using-the-wiki) using Markdown Formatting: [Cheat Sheet] (https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - Adding a [Project Page] (https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/)
 
 HW: Select Project, Research & Document on Wiki
