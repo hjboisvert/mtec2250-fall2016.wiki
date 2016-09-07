@@ -13,10 +13,11 @@ Monday – 9.5 - NO CLASS (HOLIDAY)
 Wednesday – 9.7 – Documenting Work
 - Setting Up GitHub Repo: [How To] (https://guides.github.com/activities/hello-world/#intro)
 - Creating Wiki using Markdown Formatting: [Cheat Sheet] (https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-- Adding a Project Page
+- Adding a [Project Page] (https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/)
 
 HW: Select Project, Research & Document on Wiki
 - Write Up Description, Add [Images/Sketches] (https://help.github.com/articles/adding-images-to-wikis/) &/or [Links] (https://help.github.com/articles/adding-links-to-wikis/) to Wiki
+- [GitHub Tutorial] (https://try.github.io/) & [GitHub Cheat Sheet] (https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 ## Week 3:
 
