@@ -11,7 +11,7 @@ HW: Complete Project Description Doc (Who, What, When, Where & How) for Each Ide
 Monday – 9.5 - NO CLASS (HOLIDAY)
 
 Wednesday – 9.7 – Documenting Work
-- Setting Up GitHub Repo
+- Setting Up GitHub Repo: [How To] (https://guides.github.com/activities/hello-world/#intro)
 - Creating Wiki using Markdown Formatting: [Cheat Sheet] (https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - Adding a Project Page
 
