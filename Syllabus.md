@@ -17,7 +17,7 @@ Wednesday – 9.7 – Documenting Work
 
 HW: Select Project, Research & Document on Wiki
 - Write Up Description, Add [Images/Sketches] (https://help.github.com/articles/adding-images-to-wikis/) &/or [Links] (https://help.github.com/articles/adding-links-to-wikis/) to Wiki
-- [GitHub Tutorial] (https://try.github.io/) & [GitHub Cheat Sheet] (https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+- [Getting Started with GitHub] (https://github.com/zevenrodriguez/mtec/wiki/Getting-Started-with-Github) & [GitHub Cheat Sheet] (https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 ## Week 3:
 
