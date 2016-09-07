@@ -16,7 +16,7 @@ Wednesday – 9.7 – Documenting Work
 - Adding a Project Page
 
 HW: Select Project, Research & Document on Wiki
-- Write Up Description, Add Images &/or Sketches to Wiki
+- Write Up Description, Add [Images/Sketches] (https://help.github.com/articles/adding-images-to-wikis/) &/or [Links] (https://help.github.com/articles/adding-links-to-wikis/) to Wiki
 
 ## Week 3:
 
