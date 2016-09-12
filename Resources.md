@@ -6,6 +6,9 @@ https://www.youtube.com/watch?v=0fKg7e37bQE
 Command Line for Beginners:
 https://www.youtube.com/watch?v=HVsySz-h9r4
 
+## Analog vs. Digital:
+https://learn.sparkfun.com/tutorials/analog-vs-digital#analog-and-digital-circuits
+
 ## Where to Buy Components:
 
 ● https://www.sparkfun.com/
