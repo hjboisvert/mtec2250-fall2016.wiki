@@ -21,7 +21,8 @@ HW: Select Project, Research & Document on Wiki
 
 ## Week 3:
 
-Monday – 9.12 - Sensors & Actuators (Analog vs. Digital)
+Monday – 9.12 - Sensors & Actuators ([Analog vs. Digital](https://learn.sparkfun.com/tutorials/analo
+g-vs-digital))
 
 Wednesdays – 9.14 - Inputs & Outputs Exercise
 - Diagram
