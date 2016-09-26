@@ -30,6 +30,8 @@ Id=10001&catalogId=10001&langId=-1
 
 http://www.123dapp.com/design
 
+http://cdn.123dapp.com/wp/wp-content/uploads/2016/03/123d-design-manual.pdf
+
 https://www.youtube.com/watch?v=w0GgOKlbFkA
 
 https://www.youtube.com/watch?v=hoj7GCEVqFI
@@ -43,6 +45,10 @@ https://www.youtube.com/watch?v=oyLuqYwMkLA
 https://www.youtube.com/watch?v=S5s-sMSVbi0
 
 ## 3D Preparing & Repairing
+
+http://www.meshmixer.com/
+
+http://www.mmmanual.com/
 
 https://www.youtube.com/watch?v=OlCjuIIVDuw&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb
 
@@ -67,6 +73,10 @@ https://www.youtube.com/watch?v=ogNRD4oub3c&index=10&list=PLu8TYSQ5jCFjdQBHsLoyb
 https://www.youtube.com/watch?v=SSOMVxEjNPw&index=11&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb
 
 ## 3D Printing
+
+http://www.makerbot.com/desktop
+
+http://www.thingiverse.com/
 
 https://www.youtube.com/watch?v=3hTDwQZHDsU&index=10&list=PLvy119PeSK5gUZak-0c0tqIgpWvGlED39
 
