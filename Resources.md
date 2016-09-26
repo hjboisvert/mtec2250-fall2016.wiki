@@ -42,6 +42,30 @@ https://www.youtube.com/watch?v=oyLuqYwMkLA
 
 https://www.youtube.com/watch?v=S5s-sMSVbi0
 
+## 3D Preparing & Repairing
+
+https://www.youtube.com/watch?v=OlCjuIIVDuw&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb
+
+https://www.youtube.com/watch?v=hxGaiHa40So&index=2&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb
+
+https://www.youtube.com/watch?v=m1fStAJerMY&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb&index=3
+
+https://www.youtube.com/watch?v=LUcEUuRSrks&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb&index=4
+
+https://www.youtube.com/watch?v=N8V9UnaD0Hc&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb&index=5
+
+https://www.youtube.com/watch?v=wuBKYiCYJMU&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb&index=6
+
+https://www.youtube.com/watch?v=7ToncTXx7lM&index=7&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb
+
+https://www.youtube.com/watch?v=RpLSGyt5JQA&index=8&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb
+
+https://www.youtube.com/watch?v=VEBoqg-KCPQ&index=9&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb
+
+https://www.youtube.com/watch?v=ogNRD4oub3c&index=10&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb
+
+https://www.youtube.com/watch?v=SSOMVxEjNPw&index=11&list=PLu8TYSQ5jCFjdQBHsLoybhdKXOTmpTRlb
+
 ## 3D Printing
 
 https://www.youtube.com/watch?v=3hTDwQZHDsU&index=10&list=PLvy119PeSK5gUZak-0c0tqIgpWvGlED39
