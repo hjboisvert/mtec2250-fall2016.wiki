@@ -44,3 +44,10 @@ https://www.youtube.com/watch?v=S5s-sMSVbi0
 
 ## 3D Printing
 
+https://www.youtube.com/watch?v=3hTDwQZHDsU&index=10&list=PLvy119PeSK5gUZak-0c0tqIgpWvGlED39
+
+https://www.youtube.com/watch?v=CkdmC3jJkhE&index=11&list=PLvy119PeSK5gUZak-0c0tqIgpWvGlED39
+
+https://www.youtube.com/watch?v=F9s_z7qjHOw&index=12&list=PLvy119PeSK5gUZak-0c0tqIgpWvGlED39
+
+https://www.youtube.com/watch?v=hZ45trIOg4Y&index=13&list=PLvy119PeSK5gUZak-0c0tqIgpWvGlED39
