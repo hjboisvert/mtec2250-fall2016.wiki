@@ -25,3 +25,22 @@ Id=10001&catalogId=10001&langId=-1
 ● http://www.digikey.com/
 
 ● http://www.mouser.com/
+
+## 3D Modelling 
+
+http://www.123dapp.com/design
+
+https://www.youtube.com/watch?v=w0GgOKlbFkA
+
+https://www.youtube.com/watch?v=hoj7GCEVqFI
+
+https://www.youtube.com/watch?v=Z-larUhC_no
+
+https://www.youtube.com/watch?v=_t5xQExUgX8
+
+https://www.youtube.com/watch?v=oyLuqYwMkLA
+
+https://www.youtube.com/watch?v=S5s-sMSVbi0
+
+## 3D Printing
+
