@@ -90,6 +90,8 @@ https://www.youtube.com/watch?v=hZ45trIOg4Y&index=13&list=PLvy119PeSK5gUZak-0c0t
 
 https://circuits.io/pcb
 
+https://cadsoft.io/
+
 https://learn.sparkfun.com/tutorials/using-eagle-schematic
 
 https://learn.sparkfun.com/tutorials/using-eagle-board-layout
