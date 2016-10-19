@@ -85,3 +85,17 @@ https://www.youtube.com/watch?v=CkdmC3jJkhE&index=11&list=PLvy119PeSK5gUZak-0c0t
 https://www.youtube.com/watch?v=F9s_z7qjHOw&index=12&list=PLvy119PeSK5gUZak-0c0tqIgpWvGlED39
 
 https://www.youtube.com/watch?v=hZ45trIOg4Y&index=13&list=PLvy119PeSK5gUZak-0c0tqIgpWvGlED39
+
+## Designing Schematics & PCBS
+
+https://circuits.io/pcb
+
+https://learn.sparkfun.com/tutorials/using-eagle-schematic
+
+https://learn.sparkfun.com/tutorials/using-eagle-board-layout
+
+## Measuring, Testing & Debugging 
+
+https://www.youtube.com/watch?v=GpmrVgOaDGY
+
+
