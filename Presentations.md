@@ -17,3 +17,7 @@ https://drive.google.com/file/d/0Bww4Mq2ypKEXSUlfSS1IZGhwakk/view?usp=sharing
 ## 3D Modelling & Printing
 
 https://drive.google.com/file/d/0Bww4Mq2ypKEXeERuOTljaWZjOXM/view?usp=sharing
+
+## Designing Schematics
+
+https://drive.google.com/file/d/0Bww4Mq2ypKEXMzZWREJLMkpQeFk/view?usp=sharing
