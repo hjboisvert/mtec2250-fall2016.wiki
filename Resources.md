@@ -88,6 +88,8 @@ https://www.youtube.com/watch?v=hZ45trIOg4Y&index=13&list=PLvy119PeSK5gUZak-0c0t
 
 ## Designing Schematics & PCBS
 
+https://itp.nyu.edu/physcomp/videos/videos-schematic-diagrams/
+
 https://circuits.io/pcb
 
 https://cadsoft.io/
