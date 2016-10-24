@@ -100,4 +100,9 @@ https://learn.sparkfun.com/tutorials/using-eagle-board-layout
 
 https://www.youtube.com/watch?v=GpmrVgOaDGY
 
+## Arduino
+
+https://www.arduino.cc/en/Tutorial/HomePage
+
+http://tronixstuff.com/2010/04/04/getting-started-with-arduino-chapter-zero/
 
