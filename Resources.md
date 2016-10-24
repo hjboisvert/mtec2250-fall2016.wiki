@@ -106,3 +106,7 @@ https://www.arduino.cc/en/Tutorial/HomePage
 
 http://tronixstuff.com/2010/04/04/getting-started-with-arduino-chapter-zero/
 
+http://makezine.com/category/technology/arduino/
+
+https://create.arduino.cc/projecthub
+
