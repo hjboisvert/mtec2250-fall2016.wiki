@@ -105,6 +105,10 @@ https://learn.sparkfun.com/tutorials/using-eagle-board-layout
 
 https://www.youtube.com/watch?v=GpmrVgOaDGY
 
+http://www.ohmslawcalculator.com/ohms-law-calculator
+
+http://www.petervis.com/electronics/Standard_Resistor_Values/Resistor_Colour_Code.html
+
 ## Arduino
 
 https://www.arduino.cc/en/Tutorial/HomePage
