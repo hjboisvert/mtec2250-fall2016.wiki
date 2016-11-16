@@ -92,7 +92,7 @@ HW: Write a sketch to talk to Processing or Max/MSP, document on wiki
 
 ## Week 12:
 
-Monday – 11.14 - Code Plan - Creating a Blueprint for programming your project
+Monday – 11.14 - Code Plan (https://www.khanacademy.org/computing/computer-programming/programming/good-practices/p/planning-with-pseudo-code) - Creating a Blueprint for programming your project
 
 Wednesday – 11.16 - Work on Code Plan
 
