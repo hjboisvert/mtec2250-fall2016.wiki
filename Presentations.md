@@ -29,3 +29,7 @@ https://drive.google.com/file/d/0Bww4Mq2ypKEXbVptajBxREZVSFk/view?usp=sharing
 ## Analog I/O & PWM
 
 https://drive.google.com/file/d/0Bww4Mq2ypKEXWm9NT2thamY1MlU/view?usp=sharing
+
+## Serial Communication
+
+https://drive.google.com/file/d/0Bww4Mq2ypKEXcGJXTWJicW1RWlE/view?usp=sharing
