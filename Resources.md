@@ -123,3 +123,17 @@ https://create.arduino.cc/projecthub
 
 https://www.khanacademy.org/computing/computer-programming/programming/good-practices/p/planning-with-pseudo-code
 
+## Writing Tutorials - Examples
+
+http://www.instructables.com/id/Building-a-Computer-3/
+
+https://www.instructables.com/id/Arduino-Chiptunes/
+
+https://create.arduino.cc/projecthub/doncoleman/mkr1000-temp-and-humidity-sensor-8f22ed?ref=platform&ref_id=424_trending___tutorial&offset=0
+
+https://create.arduino.cc/projecthub/Arduino_Genuino/mkr1000-wifi-robot-76a3a0?ref=platform&ref_id=424_trending___&offset=0
+
+https://create.arduino.cc/projecthub/kendfrey/animating-an-led-strip-from-a-computer-6a9624?ref=platform&ref_id=424_trending___&offset=21
+
+
+
