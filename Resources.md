@@ -119,11 +119,11 @@ http://makezine.com/category/technology/arduino/
 
 https://create.arduino.cc/projecthub
 
-## Pseudo-code
+## Pseudo-Code
 
 https://www.khanacademy.org/computing/computer-programming/programming/good-practices/p/planning-with-pseudo-code
 
-## Writing Tutorials - Examples
+## Writing Tutorials
 
 http://www.instructables.com/id/Building-a-Computer-3/
 
