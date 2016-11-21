@@ -100,7 +100,7 @@ HW: Finalize code plan & document on Wiki
 
 ## Week 13:
 
-Monday - 11.21 - Writing a Tutorial on components
+Monday - 11.21 - Writing a [Tutorial](https://www.youtube.com/watch?v=iStxkeZlZjc) on components
 
 Wednesday – 11.23 - Work on Tutorial
 
