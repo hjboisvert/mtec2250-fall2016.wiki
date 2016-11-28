@@ -33,3 +33,7 @@ https://drive.google.com/file/d/0Bww4Mq2ypKEXWm9NT2thamY1MlU/view?usp=sharing
 ## Serial Communication
 
 https://drive.google.com/file/d/0Bww4Mq2ypKEXVGQyTUJpSU9zZG8/view?usp=sharing
+
+## Final Project Steps
+
+https://drive.google.com/file/d/0Bww4Mq2ypKEXSHRIeXp3c3k0RE0/view?usp=sharing
