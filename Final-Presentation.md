@@ -3,9 +3,13 @@
 Teach someone how to make your invention step-by-step. What to include:
 
 1) materials (include everything they need to build out, both the physical object & components for circuit board)
+
 2) 3D model file (.stl for print and 123 design file for modding)
+
 3) tech schematic (this is the abstract version with icons)
+
 4) pix of final circuit board set up
+
 5) final code to run (.ino files)
 
 Please make sure you create a new page in your wiki dedicated to this. Also, don't forget to incorporate text to walk someone through.
