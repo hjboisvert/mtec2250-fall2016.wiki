@@ -19,8 +19,11 @@ Please make sure you create a new page in your wiki dedicated to this. Also, don
 Just a reminder to finalize all documentation since the mid-term (including above instructable). Such as:
 
 1) add final code (upload .ino file)
+
 2) add pix of circuit board (upload & place inside narrative)
+
 3) add pix of final 3D print & design files (upload & place inside narrative)
+
 4) add additional text to complete narrative of your process (i.e. additional trial & error, insights, what your learned & what is still outstanding).
 
 ## Presentation Format
@@ -28,6 +31,7 @@ Just a reminder to finalize all documentation since the mid-term (including abov
 This will take place in 2 parts:
 
 1) You'll present in front of the class you project & process from your wiki.
+
 2) We'll test each others projects out at your respective station.
 
 So, when you get in please set up your working prototype.
